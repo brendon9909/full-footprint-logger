@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FootPrint Logger</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Footprint Logger</h1>
+      <p>Track your daily activities</p>
+      <img class="ppic" src="./assets/profile.png" />
+    </div>
+
+    <div class="bod">
+      <div class="activities">
+        <h2>Add Activities</h2>
+        <div class="sections">
+          <button id="all" class="active">All</button>
+          <button id="transport">Transport</button>
+          <button id="food">Food</button>
+          <button id="energy">Energy</button>
+          <button id="shopping">Shopping</button>
+        </div>
+        <div class="options"></div>
+        <br />
+        <hr />
+        <div class="custom">
+          <label>Add A Custom Activity</label><br /><br />
+          <input id="actName" type="text" placeholder="Activity Name" />
+          <select id="category">
+            <option>Transport</option>
+            <option>food</option>
+            <option>energy</option>
+            <option>shopping</option>
+          </select>
+          <input id="co2" type="number" placeholder="CO₂" />
+          <button class="addAct">+ ADD</button>
+        </div>
+      </div>
+
+      <div class="total">
+        <h2>Summary</h2>
+        <div class="usage">
+          <p>Total CO₂</p>
+          <p class="cost">0.0 CO₂</p>
+          <p class="avg">average: 0.0 CO₂</p>
+        </div>
+        <div class="chart">
+          <canvas id="chartData"></canvas>
+        </div>
+        <div class="past">
+          <h2>Past Activities</h2>
+        </div>
+      </div>
+    </div>
+<br><br>
+    <div class="foot">
+      <div class="summary">
+        <div class="summaryTitle">
+        <h2>Weekly Summary</h2>
+        <h3 id="streak">Streak: 0</h3>
+        </div>
+        <P id="weeklyTotal">Weekly Total: </P>
+        <div class="barChart">
+
+        </div>
+      </div>
+
+      <div class="leaderboard">
+        <h2>Leaderboard</h2>
+        <div class="leaderboardContent"></div>
+      </div>
+    </div>
+
+    <div id="myAlert">
+      <p>Are you sure you want to Sign out?</p>
+      <button id="okBtn">Sign out</button>
+      <button id="cancelBtn">Cancel</button>
+    </div>
+
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
